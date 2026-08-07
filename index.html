@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — BigFan</title>
+<meta name="description" content="Privacy policy for the BigFan Android app (mobapp.at.FunAsia), operated by PM Radio LLC. What the app records, who receives it, and how to delete your account.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500;6..72,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#EBECE8;
+    --paper-2:#E3E5DF;
+    --ink:#14171A;
+    --ink-2:#525A56;
+    --dial:#1C4A41;
+    --dial-2:#153A33;
+    --bone:#E8EDE7;
+    --rule:#C7CDC5;
+    --needle:#C6402D;
+    --amber:#D99B22;
+
+    --display:"Barlow Condensed","Oswald","Arial Narrow",sans-serif;
+    --body:"Newsreader",Georgia,"Times New Roman",serif;
+    --mono:"DM Mono","SFMono-Regular",Consolas,monospace;
+  }
+
+  *{box-sizing:border-box}
+
+  html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:18px;
+    line-height:1.62;
+    font-weight:400;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{color:var(--dial); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+  a:hover{color:var(--needle)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--needle); outline-offset:3px}
+
+  .skip{position:absolute; left:-9999px; top:0}
+  .skip:focus{left:12px; top:12px; z-index:99; background:var(--bone); color:var(--dial); padding:10px 16px; font-family:var(--display); text-transform:uppercase; letter-spacing:.08em}
+
+  /* ---------- panel / hero ---------- */
+
+  .panel{
+    background:var(--dial);
+    background-image:linear-gradient(180deg,var(--dial) 0%,var(--dial-2) 100%);
+    color:var(--bone);
+    padding:34px 0 0;
+    border-bottom:3px solid var(--dial-2);
+  }
+  .wrap{max-width:1090px; margin:0 auto; padding:0 28px}
+
+  .brandbar{
+    display:flex; align-items:baseline; justify-content:space-between;
+    gap:20px; flex-wrap:wrap;
+    font-family:var(--mono); font-size:11.5px; letter-spacing:.1em; text-transform:uppercase;
+    color:rgba(232,237,231,.62);
+  }
+  .brandbar strong{
+    font-family:var(--display); font-weight:700; font-size:20px; letter-spacing:.14em;
+    color:var(--bone);
+  }
+
+  .panel h1{
+    font-family:var(--display); font-weight:600;
+    font-size:clamp(56px,13vw,132px);
+    line-height:.86; letter-spacing:-.005em; text-transform:uppercase;
+    margin:26px 0 0;
+  }
+  .panel h1 span{display:block}
+  .panel h1 .lo{color:rgba(232,237,231,.42)}
+
+  .lede{
+    font-size:clamp(18px,2.1vw,21px); line-height:1.5; font-weight:300;
+    max-width:52ch; margin:22px 0 0; color:rgba(232,237,231,.9);
+  }
+
+  /* tuning strip */
+  .tuner{position:relative; margin:34px 0 0; padding-bottom:4px}
+  .tuner__scale{
+    height:34px;
+    border-top:1px solid rgba(232,237,231,.34);
+    background-image:
+      repeating-linear-gradient(90deg,rgba(232,237,231,.55) 0 1px,transparent 1px 8px),
+      repeating-linear-gradient(90deg,rgba(232,237,231,.55) 0 1px,transparent 1px 40px);
+    background-size:100% 9px,100% 19px;
+    background-repeat:no-repeat;
+    background-position:0 0,0 0;
+  }
+  .tuner__marks{
+    display:flex; justify-content:space-between;
+    font-family:var(--mono); font-size:11px; letter-spacing:.06em;
+    color:rgba(232,237,231,.5); margin-top:-6px;
+  }
+  .tuner__needle{
+    position:absolute; top:-6px; bottom:14px; left:8%;
+    width:2px; background:var(--needle);
+    box-shadow:0 0 10px rgba(198,64,45,.55);
+    animation:sweep 1.6s cubic-bezier(.16,.9,.24,1) both;
+  }
+  .tuner__needle::before{
+    content:""; position:absolute; top:-5px; left:-4px;
+    width:10px; height:10px; border-radius:50%; background:var(--needle);
+  }
+  @keyframes sweep{ from{left:4%} to{left:63%} }
+
+  .promises{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:rgba(232,237,231,.2);
+    margin:38px 0 0; border-top:1px solid rgba(232,237,231,.2);
+  }
+  .promise{background:var(--dial-2); padding:20px 22px 22px}
+  .promise b{
+    display:block; font-family:var(--display); font-weight:600; text-transform:uppercase;
+    letter-spacing:.05em; font-size:20px; line-height:1.1;
+  }
+  .promise span{
+    display:block; margin-top:7px; font-size:14.5px; line-height:1.45;
+    color:rgba(232,237,231,.66);
+  }
+  .promise::before{
+    content:""; display:block; width:9px; height:9px; border-radius:50%;
+    border:2px solid var(--needle); margin-bottom:13px;
+  }
+
+  .stamp{
+    display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+    font-family:var(--mono); font-size:11.5px; letter-spacing:.09em; text-transform:uppercase;
+    color:rgba(232,237,231,.6); padding:16px 0 20px;
+  }
+
+  /* ---------- layout ---------- */
+
+  .shell{
+    max-width:1090px; margin:0 auto; padding:0 28px;
+    display:grid; grid-template-columns:186px minmax(0,1fr); gap:58px;
+    align-items:start;
+  }
+
+  /* dial navigation */
+  .rail{position:sticky; top:34px; padding:56px 0 40px}
+  .rail__title{
+    font-family:var(--mono); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--ink-2); margin-bottom:16px;
+  }
+  .rail__list{position:relative; list-style:none; margin:0; padding:0 0 0 20px; border-left:1px solid var(--rule)}
+  .rail__list li{position:relative}
+  .rail__list a{
+    display:flex; gap:9px; align-items:baseline;
+    padding:6px 0; text-decoration:none; color:var(--ink-2);
+    font-family:var(--display); font-size:16px; font-weight:500;
+    text-transform:uppercase; letter-spacing:.045em; line-height:1.15;
+  }
+  .rail__list a::before{
+    content:""; position:absolute; left:-21px; top:13px;
+    width:9px; height:1px; background:var(--rule);
+  }
+  .rail__num{font-family:var(--mono); font-size:10.5px; letter-spacing:0; color:var(--rule)}
+  .rail__list a:hover{color:var(--dial)}
+  .rail__list a:hover::before{background:var(--dial); width:14px}
+  .rail__list a[aria-current="true"]{color:var(--dial)}
+  .rail__list a[aria-current="true"] .rail__num{color:var(--needle)}
+  .rail__list li.rail__needle{
+    position:absolute; left:-1px; top:0; width:3px; height:20px;
+    background:var(--needle); transition:transform .32s cubic-bezier(.16,.9,.24,1); will-change:transform;
+  }
+
+  /* ---------- article ---------- */
+
+  main{padding:52px 0 0; max-width:70ch}
+
+  section{padding:0 0 6px; scroll-margin-top:26px}
+  section + section{margin-top:52px; border-top:1px solid var(--rule); padding-top:38px}
+
+  h2{
+    font-family:var(--display); font-weight:600; text-transform:uppercase;
+    font-size:clamp(30px,4.4vw,40px); line-height:1.02; letter-spacing:.005em;
+    margin:0 0 20px; display:flex; gap:14px; align-items:flex-start;
+  }
+  h2 .n{
+    font-family:var(--mono); font-size:12px; font-weight:400; letter-spacing:0;
+    color:var(--needle); padding-top:.55em; flex:none;
+  }
+
+  h3{
+    font-family:var(--display); font-weight:600; text-transform:uppercase;
+    letter-spacing:.06em; font-size:17px; color:var(--dial);
+    margin:34px 0 10px;
+  }
+
+  p{margin:0 0 17px}
+  main ul{margin:0 0 18px; padding:0; list-style:none}
+  main ul li{position:relative; padding-left:22px; margin-bottom:9px}
+  main ul li::before{
+    content:""; position:absolute; left:0; top:.72em;
+    width:9px; height:1px; background:var(--needle);
+  }
+  strong{font-weight:600}
+
+  .intro{font-size:19.5px; line-height:1.55}
+
+  /* label / value tables */
+  .rows{width:100%; border-collapse:collapse; margin:0 0 20px; font-size:16.5px}
+  .rows th{
+    text-align:left; vertical-align:top; width:38%; padding:13px 20px 13px 0;
+    font-family:var(--display); font-weight:600; text-transform:uppercase;
+    letter-spacing:.045em; font-size:16px; color:var(--dial); line-height:1.22;
+    border-bottom:1px solid var(--rule);
+  }
+  .rows td{vertical-align:top; padding:13px 0; border-bottom:1px solid var(--rule); line-height:1.5}
+  .rows tr:first-child th,.rows tr:first-child td{border-top:1px solid var(--rule)}
+
+  /* callout */
+  .note{
+    border-left:3px solid var(--needle); background:var(--paper-2);
+    padding:17px 22px; margin:0 0 20px; font-size:17px;
+  }
+  .note p:last-child{margin-bottom:0}
+
+  /* vendor block */
+  .vendor{margin:0 0 26px}
+  .vendor h4{
+    font-family:var(--display); font-weight:700; text-transform:uppercase;
+    letter-spacing:.05em; font-size:19px; margin:0 0 4px;
+  }
+  .vendor .role{font-size:16.5px; color:var(--ink-2); margin:0 0 8px}
+  .vendor .meta{font-family:var(--mono); font-size:12.5px; line-height:1.7; margin:0; word-break:break-word}
+  .vendor .meta span{color:var(--ink-2)}
+
+  .contact{font-size:17px; line-height:1.75}
+  .contact .name{font-family:var(--display); font-weight:700; text-transform:uppercase; letter-spacing:.05em; font-size:22px}
+
+  footer{
+    margin-top:64px; border-top:3px solid var(--dial);
+    padding:22px 0 60px; font-size:14.5px; color:var(--ink-2); max-width:70ch;
+  }
+  footer p{margin:0 0 6px}
+  .footstamp{font-family:var(--mono); font-size:11px; letter-spacing:.09em; text-transform:uppercase}
+
+  /* ---------- responsive ---------- */
+
+  @media (max-width:960px){
+    .shell{grid-template-columns:minmax(0,1fr); gap:0}
+    .rail{
+      position:sticky; top:0; z-index:20; padding:0;
+      margin:0 -28px; background:var(--paper);
+      border-bottom:1px solid var(--rule);
+    }
+    .rail__title,.rail__needle{display:none}
+    .rail__list{
+      display:flex; gap:0; overflow-x:auto; border-left:0;
+      padding:0 20px; -webkit-overflow-scrolling:touch; scrollbar-width:none;
+    }
+    .rail__list::-webkit-scrollbar{display:none}
+    .rail__list a{padding:13px 14px 12px; white-space:nowrap; border-bottom:2px solid transparent}
+    .rail__list a::before{display:none}
+    .rail__list a[aria-current="true"]{border-bottom-color:var(--needle)}
+    main{padding-top:38px}
+    .promises{grid-template-columns:1fr}
+    body{font-size:17px}
+  }
+
+  @media (max-width:560px){
+    .wrap,.shell{padding:0 20px}
+    .rail{margin:0 -20px}
+    .rows th{width:100%; display:block; border-bottom:0; padding:14px 0 2px}
+    .rows td{display:block; padding:0 0 14px}
+    .rows tr:first-child td{border-top:0}
+    .tuner__marks{font-size:10px}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .tuner__needle{animation:none; left:63%}
+    .rail__needle{transition:none}
+    *{animation-duration:.01ms !important}
+  }
+
+  @media print{
+    body{background:#fff; font-size:11pt}
+    .panel{background:#fff; color:#000; border-bottom:2px solid #000; padding-top:0}
+    .panel h1 .lo{color:#666}
+    .lede,.stamp,.brandbar{color:#000}
+    .tuner,.rail,.promises{display:none}
+    .shell{display:block; max-width:none; padding:0}
+    section{break-inside:avoid}
+    a{color:#000}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#doc">Skip to policy</a>
+
+<header class="panel">
+  <div class="wrap">
+    <div class="brandbar">
+      <strong>BigFan</strong>
+      <span>PM Radio LLC &nbsp;·&nbsp; McKinney, Texas &nbsp;·&nbsp; mobapp.at.FunAsia</span>
+    </div>
+
+    <h1><span class="lo">Privacy</span><span>Policy</span></h1>
+
+    <p class="lede">BigFan is a South Asian radio, podcast and interview app for Android. This page sets out what the app records while you listen, who receives it, and how to have it deleted.</p>
+
+    <div class="tuner" aria-hidden="true">
+      <div class="tuner__scale"></div>
+      <div class="tuner__needle"></div>
+      <div class="tuner__marks"><span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span></div>
+    </div>
+
+    <div class="promises">
+      <div class="promise"><b>Never sold</b><span>We do not sell your personal information to anyone.</span></div>
+      <div class="promise"><b>No location trail</b><span>Location sets your region and city. We do not keep a movement history.</span></div>
+      <div class="promise"><b>No ad profiling</b><span>Your listening is not used to build third-party advertising profiles.</span></div>
+    </div>
+
+    <div class="stamp">
+      <span>Last updated — 7 August 2026</span>
+      <span>Applies to the BigFan Android application</span>
+    </div>
+  </div>
+</header>
+
+<div class="shell" id="doc">
+
+  <nav class="rail" aria-label="Sections">
+    <div class="rail__title">Contents</div>
+    <ul class="rail__list">
+      <li class="rail__needle" aria-hidden="true"></li>
+      <li><a href="#s1"><span class="rail__num">01</span> What we collect</a></li>
+      <li><a href="#s2"><span class="rail__num">02</span> Why we use it</a></li>
+      <li><a href="#s3"><span class="rail__num">03</span> Legal bases</a></li>
+      <li><a href="#s4"><span class="rail__num">04</span> Who receives it</a></li>
+      <li><a href="#s5"><span class="rail__num">05</span> Permissions</a></li>
+      <li><a href="#s6"><span class="rail__num">06</span> Retention</a></li>
+      <li><a href="#s7"><span class="rail__num">07</span> Your rights</a></li>
+      <li><a href="#s8"><span class="rail__num">08</span> Children</a></li>
+      <li><a href="#s9"><span class="rail__num">09</span> Transfers</a></li>
+      <li><a href="#s10"><span class="rail__num">10</span> Security</a></li>
+      <li><a href="#s11"><span class="rail__num">11</span> Changes</a></li>
+      <li><a href="#s12"><span class="rail__num">12</span> Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <p class="intro">BigFan is operated by PM Radio LLC (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what information the app collects, why we collect it, who we share it with, and the choices you have. If you do not agree with this policy, please do not use the app.</p>
+
+    <section id="s1">
+      <h2><span class="n">01</span> Information we collect</h2>
+
+      <h3>Information you give us</h3>
+      <p><strong>Account information.</strong> BigFan requires an account. You sign in with Google, and we receive your <strong>email address, display name and profile photo URL</strong> from your Google account, along with a unique account identifier. We do not receive or store your Google password.</p>
+      <p><strong>Content you submit.</strong> Trivia answers, promotional or redemption codes you enter, and station presets you assign.</p>
+
+      <h3>Information collected automatically</h3>
+      <p><strong>Listening and usage activity.</strong> We record what you listen to and how you use the app so we can run the points and rewards programme, show your listening history, and improve the service. This includes:</p>
+      <ul>
+        <li>stations, podcast episodes and interviews you play, and when you started, paused, resumed or stopped them</li>
+        <li>listening session length and accumulated listening time</li>
+        <li>screens you view and buttons you tap within the app</li>
+        <li>searches you run in the app</li>
+        <li>content you share from the app</li>
+        <li>sign-in and sign-out events</li>
+        <li>notifications you open</li>
+      </ul>
+
+      <p><strong>Points, rewards and trivia records.</strong> Your points balance and the ledger of how points were earned and spent, rewards you have claimed, codes you have redeemed, and trivia questions you have answered.</p>
+
+      <p><strong>Approximate and precise location.</strong> With your permission, the app uses your device location to show stations and content available in your region, to display your city on the home screen, and to filter region-restricted stations, banners, trivia and offers.</p>
+      <div class="note">
+        <p>Location is used to determine your region and city. <strong>We do not build a location history or track your movements over time.</strong> You can decline this permission or revoke it at any time in Android Settings, and the app will fall back to a default region.</p>
+      </div>
+
+      <p><strong>Device and technical information.</strong> A Firebase installation identifier, a Firebase Cloud Messaging token used to deliver push notifications, device model, operating system version, app version, language, and general diagnostic information.</p>
+
+      <p><strong>Install attribution.</strong> When you install BigFan from a link shared by another user, Google Play provides us with the referral code contained in that link. We use it solely to credit the referring user with points. We record the referring account, the referred account, the points awarded, and the timestamp.</p>
+
+      <p><strong>Session analytics and session replay.</strong> We use <strong>Microsoft Clarity</strong> to understand how people use the app. Clarity records interaction data such as taps, scrolls, screen transitions and session recordings or heatmaps of your use of the app. This helps us find usability problems and fix bugs. See <a href="#s4">section 04</a> for more.</p>
+
+      <h3>Information stored only on your device</h3>
+      <p>Podcast episodes you choose to download for offline listening are stored <strong>on your device only</strong> and are not uploaded to us. Alarm settings, home-screen widget presets and cached content also remain on your device. Deleting the app removes them.</p>
+    </section>
+
+    <section id="s2">
+      <h2><span class="n">02</span> Why we use your information</h2>
+      <table class="rows">
+        <tbody>
+          <tr><th scope="row">Provide streaming, playback and offline downloads</th><td>Account ID, playback activity, device information</td></tr>
+          <tr><th scope="row">Operate the points, rewards, trivia and referral programme</th><td>Account ID, listening activity, trivia answers, redemption records, install referral</td></tr>
+          <tr><th scope="row">Show region-appropriate stations and content</th><td>Location, region</td></tr>
+          <tr><th scope="row">Deliver push notifications and on-air trivia alerts</th><td>Messaging token, notification preferences</td></tr>
+          <tr><th scope="row">Show your listening history and presets across sessions</th><td>Account ID, listening history, presets</td></tr>
+          <tr><th scope="row">Diagnose crashes, fix bugs and improve the app</th><td>Usage analytics, session analytics, technical information</td></tr>
+          <tr><th scope="row">Prevent abuse of the points and rewards programme</th><td>Account ID, redemption and referral records</td></tr>
+        </tbody>
+      </table>
+      <div class="note">
+        <p>We do <strong>not</strong> sell your personal information, and we do not use your information for third-party advertising profiling.</p>
+      </div>
+    </section>
+
+    <section id="s3">
+      <h2><span class="n">03</span> Legal bases for processing</h2>
+      <p>Where the UK GDPR or EU GDPR applies to users in the EEA and UK, we rely on:</p>
+      <ul>
+        <li><strong>Contract</strong> — to provide the app, your account, and the points and rewards programme you signed up for.</li>
+        <li><strong>Consent</strong> — for location access and push notifications, which you grant through Android permission prompts and can withdraw at any time.</li>
+        <li><strong>Legitimate interests</strong> — to keep the service secure, prevent abuse of the rewards programme, and improve the app.</li>
+      </ul>
+    </section>
+
+    <section id="s4">
+      <h2><span class="n">04</span> Service providers and third parties</h2>
+      <p>We share information with the following providers, who process it on our behalf:</p>
+
+      <div class="vendor">
+        <h4>Google LLC / Firebase</h4>
+        <p class="role">Authentication, database storage, analytics, push notifications, and Google Cast.</p>
+        <p class="meta"><span>Services:</span> Firebase Authentication, Cloud Firestore, Firebase Analytics, Firebase Cloud Messaging, Google Cast, Google Play Install Referrer<br>
+        <span>Policy:</span> <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></p>
+      </div>
+
+      <div class="vendor">
+        <h4>Microsoft Corporation</h4>
+        <p class="role">Microsoft Clarity, for session analytics, heatmaps and session replay of your use of the app.</p>
+        <p class="meta"><span>Policy:</span> <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">privacy.microsoft.com/privacystatement</a></p>
+      </div>
+      <p>Clarity is configured to mask sensitive input by default. We do not intentionally capture the contents of password or payment fields, and the app does not collect payment details at all.</p>
+
+      <div class="vendor">
+        <h4>Content and streaming infrastructure</h4>
+        <p class="role">Audio streams and podcast feeds are delivered from FunAsia Network servers and third-party streaming providers, which necessarily receive your IP address in order to deliver audio to your device.</p>
+      </div>
+
+      <p>We may also disclose information where required by law, to enforce our terms, or to protect the rights, safety or property of our users or of PM Radio LLC.</p>
+    </section>
+
+    <section id="s5">
+      <h2><span class="n">05</span> Permissions the app requests</h2>
+      <table class="rows">
+        <tbody>
+          <tr><th scope="row">Internet, network state</th><td>Stream audio and load content</td></tr>
+          <tr><th scope="row">Location (precise and approximate)</th><td>Show stations and offers available in your region and your city. Optional</td></tr>
+          <tr><th scope="row">Notifications</th><td>On-air trivia alerts, alarms, and announcements. Optional</td></tr>
+          <tr><th scope="row">Foreground service (media playback)</th><td>Keep audio playing when you leave the app or lock the screen</td></tr>
+          <tr><th scope="row">Foreground service (data sync)</th><td>Complete podcast downloads you have started when the app is in the background</td></tr>
+          <tr><th scope="row">Alarms and reminders</th><td>Fire the wake-to-radio alarm at the time you set. Optional</td></tr>
+          <tr><th scope="row">Run at startup</th><td>Re-arm an alarm you set after your device restarts</td></tr>
+          <tr><th scope="row">Wake lock</th><td>Keep playback running reliably</td></tr>
+        </tbody>
+      </table>
+      <p>You can revoke location, notification and alarm permissions at any time in Android Settings without losing access to the rest of the app.</p>
+    </section>
+
+    <section id="s6">
+      <h2><span class="n">06</span> Data retention</h2>
+      <p>We keep your account information and points, rewards and listening records for as long as your account is active, because they are what the rewards programme is built on. Analytics and session data are retained according to the retention periods of Google Analytics and Microsoft Clarity respectively.</p>
+      <p>When you delete your account, we delete or anonymise your personal information within <strong>30 days</strong>, except where we must keep records to comply with legal obligations or to resolve disputes.</p>
+    </section>
+
+    <section id="s7">
+      <h2><span class="n">07</span> Your rights and choices</h2>
+      <p>Depending on where you live, you may have the right to:</p>
+      <ul>
+        <li>access the personal information we hold about you</li>
+        <li>correct information that is inaccurate</li>
+        <li><strong>delete your account and associated personal information</strong></li>
+        <li>object to or restrict certain processing</li>
+        <li>receive a copy of your information in a portable format</li>
+        <li>withdraw consent for location or notifications at any time</li>
+      </ul>
+
+      <h3>Delete your account</h3>
+      <p>Email us at <a href="mailto:sankalp@funasia.net">sankalp@funasia.net</a> from the email address associated with your account, or use the account deletion option in the app where available. Google Play requires that account deletion be requestable outside the app, and you can do so at <a href="https://bigfantv.com" rel="noopener">bigfantv.com</a>.</p>
+
+      <h3>California residents (CCPA / CPRA)</h3>
+      <p>We do not sell or share personal information as those terms are defined under California law. You have the right to know, delete and correct your personal information, and not to be discriminated against for exercising those rights.</p>
+
+      <h3>Analytics opt-out</h3>
+      <p>You can limit analytics collection by disabling ad personalisation in your device settings and by uninstalling the app.</p>
+    </section>
+
+    <section id="s8">
+      <h2><span class="n">08</span> Children</h2>
+      <p>BigFan is not directed at children under <strong>13</strong>, or under 16 where local law requires, and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, contact us at <a href="mailto:sankalp@funasia.net">sankalp@funasia.net</a> and we will delete it.</p>
+    </section>
+
+    <section id="s9">
+      <h2><span class="n">09</span> International transfers</h2>
+      <p>We are based in the United States, and our service providers process data in the United States and other countries. If you use BigFan from outside the United States, your information will be transferred to and processed in the United States, where data protection laws may differ from those in your country. Where required, we rely on appropriate safeguards such as the European Commission&rsquo;s Standard Contractual Clauses.</p>
+    </section>
+
+    <section id="s10">
+      <h2><span class="n">10</span> Security</h2>
+      <p>We use industry-standard measures to protect your information, including encrypted connections (HTTPS/TLS) between the app and our servers, authentication through Google Sign-In, and access controls on our databases. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+    </section>
+
+    <section id="s11">
+      <h2><span class="n">11</span> Changes to this policy</h2>
+      <p>We may update this policy from time to time. When we do, we will revise the &ldquo;Last updated&rdquo; date above, and where the changes are significant we will notify you in the app or by other reasonable means. Continued use of BigFan after a change takes effect means you accept the updated policy.</p>
+    </section>
+
+    <section id="s12">
+      <h2><span class="n">12</span> Contact us</h2>
+      <p class="contact">
+        <span class="name">PM Radio LLC</span><br>
+        6850 TPC Dr, #108<br>
+        McKinney, Texas 75070, United States<br><br>
+        Email: <a href="mailto:sankalp@funasia.net">sankalp@funasia.net</a><br>
+        Website: <a href="https://bigfantv.com" rel="noopener">bigfantv.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>This policy covers the BigFan Android application. Audio streams, websites and other services operated by FunAsia Network may be governed by separate policies.</p>
+      <p class="footstamp">Last updated 7 August 2026 &nbsp;·&nbsp; PM Radio LLC</p>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('.rail__list a'));
+  var needle = document.querySelector('.rail__needle');
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var current = -1;
+
+  function setActive(i){
+    if(i === current || i < 0) return;
+    current = i;
+    links.forEach(function(a,n){
+      if(n === i){ a.setAttribute('aria-current','true'); } else { a.removeAttribute('aria-current'); }
+    });
+    if(needle && window.innerWidth > 960){
+      var a = links[i];
+      needle.style.transform = 'translateY(' + (a.offsetTop + (a.offsetHeight/2) - 10) + 'px)';
+    }
+  }
+
+  if('IntersectionObserver' in window){
+    var seen = {};
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ seen[e.target.id] = e.isIntersecting ? e.intersectionRatio : 0; });
+      var best = -1, bestVal = 0;
+      sections.forEach(function(s,i){
+        var v = seen[s.id] || 0;
+        if(v > bestVal){ bestVal = v; best = i; }
+      });
+      if(best > -1) setActive(best);
+    }, { rootMargin:'-12% 0px -55% 0px', threshold:[0,.1,.4,.8,1] });
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  setActive(0);
+  window.addEventListener('resize', function(){ var c = current; current = -1; setActive(c); });
+})();
+</script>
+
+</body>
+</html>
